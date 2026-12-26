@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php
 $version = getenv("APP_VERSION") ?: "1.0.0";
 $hostname = gethostname();
@@ -17,4 +18,25 @@ code{background:#eee;padding:.2rem}</style>
  <p>Date du serveur : <?= date("Y-m-d H:i:s") ?></p>
  <p>Version PHP : <?= phpversion() ?></p>
 </body>
+=======
+<?php
+$version = getenv("APP_VERSION") ?: "1.0.0";
+$hostname = gethostname();
+?>
+<!doctype html>
+<html lang="fr">
+<head>
+ <meta charset="utf-8">
+ <title>TP Docker PHP</title>
+ <style>body{font-family:Arial;margin:3rem;line-height:1.5}
+code{background:#eee;padding:.2rem}</style>
+</head>
+<body>
+ <h1>Mon application PHP miniature conteneurisée avec Apache</h1>
+ <p>Version applicative : <strong><?= htmlspecialchars($version) ?></strong></p>
+ <p>Conteneur : <code><?= htmlspecialchars($hostname) ?></code></p>
+ <p>Date du serveur : <?= date("Y-m-d H:i:s") ?></p>
+ <p>Version PHP : <?= phpversion() ?></p>
+</body>
+>>>>>>> fe605cec19625858004d81ba778548be8429b002
 </html>
